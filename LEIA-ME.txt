@@ -1,0 +1,71 @@
+SIMULADO FAETEC - PORTUGUES + MATEMATICA (TECNICO INTEGRADO)
+=============================================================
+BANCO DE 200 QUESTOES (100 Portugues + 100 Matematica) - gabarito comentado
+Cada tentativa SORTEIA 40 questoes diferentes (20 + 20), sem repetir
+questao dentro da tentativa e cobrindo todos os temas. Refazer = prova nova.
+cronometro de 3h30, igual a prova de verdade - aulas por tema
+registro de tentativas, reinicios e saidas no meio
+
+As questoes sao ORIGINAIS, criadas no estilo e nos temas das provas
+oficiais COSEAC/UFF 2025.1 e 2026.1 (Edital 04). Nenhuma questao foi
+copiada das provas reais.
+
+
+>>> JEITO MAIS FACIL <<<
+Clique 2 vezes em:  ABRIR-SIMULADO.bat
+Pronto. O simulado abre no Chrome/Edge automaticamente.
+
+Se aparecer aviso azul do Windows ("O Windows protegeu o PC"),
+clique em "Mais informacoes" e depois em "Executar assim mesmo".
+Isso acontece com todo arquivo .bat baixado da internet.
+
+
+>>> SE PREFERIR ABRIR NA MAO <<<
+1. Clique com o botao DIREITO em "simulado.html"
+2. "Abrir com"  ->  Google Chrome  (ou Microsoft Edge)
+3. Se nao aparecer na lista: "Escolher outro aplicativo" e procure em
+   C:\Program Files\Google\Chrome\Application\chrome.exe
+
+!!! IMPORTANTE !!!
+NAO abra com Internet Explorer, Bloco de Notas, Word ou Excel.
+No Internet Explorer a tela fica em branco (o codigo e moderno demais).
+No Bloco de Notas aparece o codigo em vez do simulado.
+
+
+>>> COMO USAR NO PLANO DE ESTUDO <<<
+- Dias de semana (treino por tema): clique em "Treinar sem tempo".
+  Responda, confirme e leia o motivo de CADA alternativa.
+  Na questao errada, abra a aula do tema antes de seguir.
+- Simulado completo: clique em "Iniciar simulado" (3h30, nao pausa).
+  Cada tentativa sorteia 40 questoes diferentes do banco de 200,
+  entao da para refazer varias vezes sem decorar as respostas.
+  A sobreposicao media entre uma tentativa e outra e de umas 8
+  questoes em 40 (medido em 100 sorteios de teste).
+- Os simulados OFICIAIS do plano continuam sendo as provas em PDF:
+  13/12 a prova 2025.1 e 03/01 a prova 2026.1, cronometradas.
+  Este simulado aqui e o treino entre uma e outra.
+- No fim, a tela mostra o resultado POR TEMA (Portugues e Matematica
+  separados, so os temas daquela tentativa). Anote os temas fracos
+  no caderno de erros.
+- O painel no topo conta tentativas, reinicios e saidas no meio.
+- Ao chegar em 0:00:00 o simulado encerra e corrige sozinho.
+
+
+>>> DIFERENCA PARA A PROVA DE VERDADE <<<
+Aqui cada questao tem 5 alternativas (padrao dos simulados da casa).
+Na prova oficial da FAETEC sao 4 alternativas (A, B, C, D).
+O conteudo e o nivel sao os mesmos; so muda a quantidade de opcoes.
+
+
+>>> NAO PRECISA DE INTERNET <<<
+Tudo funciona offline, e so abrir o simulado.html no navegador.
+O historico fica salvo no navegador do computador/celular.
+
+
+>>> PUBLICAR NO GITHUB PAGES (DEPOIS) <<<
+Ainda NAO esta publicado. Publicar e um passo posterior, so com o OK
+do dono, no repositorio simulado-faetec. Depois de publicado, o link
+abre direto no navegador do celular, sem precisar do arquivo.
+
+
+Problemas? O .bat precisa estar na MESMA PASTA do simulado.html.
